@@ -53,13 +53,6 @@
 
 <img src="https://skillicons.dev/icons?i=git,github,postman" alt="Git, GitHub, Postman" />
 
-## 🚀 Projects
-
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **[JustDay](https://github.com/Dev-Shanawas/Just_day)** | A same-day gig marketplace that connects workers with local employers, with live chat and location-based job updates | React, PHP, Node.js, Socket.io, SQL |
-| **IEEE Smart Quiz** | A real-time quiz platform used for 100+ live campus events, with leaderboards and a challenge mode | Node.js, PHP, MongoDB, Socket.io, RabbitMQ |
-
 ---
 
 <div align="center">
